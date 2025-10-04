@@ -1,0 +1,207 @@
+.logos {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.logos img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.cube {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.cube img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.exit {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+}
+#mode-btn {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  margin-top: 160px;
+}
+#mode-btn a {
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  max-width: 98;
+  color: #a4a6b3;
+  text-decoration: none;
+}
+
+.exit {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+.exit:hover {
+  transform: scale(1.11);
+  transition: all 0.8s;
+}
+
+.exit a {
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  max-width: 98;
+  color: #a4a6b3;
+  text-decoration: none;
+}
+
+.cube-link {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 100px;
+  line-height: 100%;
+  letter-spacing: 0.4px;
+  color: #a4a6b3;
+  max-width: 105px;
+}
+
+.container {
+  max-width: 650px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.logos:hover {
+  background-color: #868a9f;
+  transform: scale(1.3);
+  transition: all 0.8s;
+}
+
+.flex-btns {
+  display: flex;
+  gap: 30px;
+}
+
+.flex-div {
+  display: flex;
+}
+
+td,
+th {
+  border: 1px solid white;
+  padding: 8px;
+}
+
+.fre {
+  padding: 13px 27px;
+  font-family: Lato;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  border: none;
+  border-radius: 5px;
+}
+
+.sre {
+  border-radius: 5px;
+}
+
+.fre {
+  padding: 10px 30px;
+}
+
+.fri {
+  background-color: #10cd45;
+  border-radius: 5px;
+}
+
+caption {
+  margin-top: 100px;
+  margin-bottom: 50px;
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #878787;
+}
+
+.colorful:hover {
+  background-color: #33373a;
+  transition: all 1s;
+  color: black;
+}
+
+.colorful:hover .best {
+  color: white;
+}
+
+table {
+  padding-bottom: 100px;
+  padding-top: 100px;
+}
+
+.over {
+  font-size: 50px;
+}
+
+body {
+  padding-bottom: 100px;
+}
+
+td {
+  font-family: Lato;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+/* 
+td,
+tr,
+table {
+  border-collapse: collapse;
+  border: 1px solid white;
+} */
+
+td {
+  padding: 25px 100px;
+}
+
+thead {
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #878787;
+  max-width: 72px;
+}
+
+.th-r {
+  padding: 25px 50px 0px;
+}
+
+.img-td {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.dollor {
+  color: #00ca39;
+}
+
+.dollors {
+  color: #e44067;
+}
